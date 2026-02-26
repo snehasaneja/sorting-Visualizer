@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorting Visualizer (C++ + WASM)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Sorting Visualizer</h1>
+
+    <div class="controls">
+    
+    <select id="data-type">
+    <option value="int">Integers</option>
+    <option value="char">Characters</option>
+    <option value="string">Strings</option>
+    </select>
+
+    <select id="algorithm">
+        <option value="0">Bubble Sort</option>
+        <option value="1">Selection Sort</option>
+        <option value="2">Insertion Sort</option>
+        <option value="3">Merge Sort</option>
+        <option value="4">Quick Sort</option>
+    </select>
+
+    <input type="number" id="array-size" placeholder="Size (e.g. 30)" min="5" max="200">
+
+    <button id="generate">Generate Random</button>
+
+    <input type="text" id="custom-array" placeholder="5,3,8  OR  a,b,c  OR  hello">
+
+    <button id="apply-custom">Apply Custom Array</button>
+
+    <button id="start">Start</button>
+
+   <label>Speed:</label>
+   <span>Very Slow</span>
+   <input type="range" id="speed" min="1" max="100" value="40">
+   <span>Fast</span>
+
+</div>
+
+
+    <div id="array-container"></div>
+
+    <script src="wasm/sorting.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

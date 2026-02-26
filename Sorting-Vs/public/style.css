@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px 0;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+select, button, input {
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+}
+
+button {
+    background: #00adb5;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #007b80;
+}
+
+#array-container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 400px;
+    width: 90%;
+    margin: auto;
+    border: 2px solid #333;
+    padding: 10px;
+}
+
+.bar {
+    margin: 0 4px;
+    background: #00adb5;
+    width: 50px; /* wider bars */
+    transition: height 0.2s ease;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.bar-label {
+    color: white;
+    font-size: 12px;
+    padding-bottom: 5px;
+    text-align: center;
+    word-break: break-word;
+}
+
+.bar.active {
+    background: #ff5722;
+}
+
+#custom-array {
+    width: 300px;
+}
+.bar {
+    width: 50px;
+    margin: 0 4px;
+    background: linear-gradient(to top, #1e5bd7, #6fb3ff);
+    border-radius: 4px 4px 0 0;
+    transition: all 0.2s ease;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* comparing */
+.bar.compare {
+    background: linear-gradient(to top, #ffb300, #ffd54f);
+}
+
+/* swapping */
+.bar.swap {
+    background: linear-gradient(to top, #e53935, #ff6f60);
+}
+
+/* sorted */
+.bar.sorted {
+    background: linear-gradient(to top, #00c853, #69f0ae);
+}
+
+/* pivot */
+.bar.pivot {
+    background: linear-gradient(to top, #8e24aa, #ce93d8);
+}
+
+.bar-label {
+    position: absolute;
+    bottom: 6px;
+    color: white;
+    font-weight: bold;
+}
